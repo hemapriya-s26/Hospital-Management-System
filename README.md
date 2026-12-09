@@ -3,8 +3,10 @@
 
 ## 👩‍💻 Intern Details
 
-**Intern ID:** CIS 719  
-**Full Name:** Hema Priya S  
+**Intern ID:** CIS719  
+**Full Name:** Hemapriya S  
+**Number of Weeks:** 4 Weeks
+
 **Project Name:** Hospital Management System  
 **Project Level:** Intermediate  
 
@@ -158,30 +160,7 @@ This project uses text files for storing application data.
 
 # 📸 Screenshots
 
-
-## Welcome Page
-
-![Welcome Page](screenshots1/welcome-page.png)
-
-
-## Patient Dashboard
-
-![Patient Dashboard](screenshots1/patient-dashboard.png)
-
-
-## Doctor Dashboard
-
-![Doctor Dashboard](screenshots1/doctor-dashboard.png)
-
-
-## Admin Dashboard
-
-![Admin Dashboard](screenshots1/admin-dashboard.png)
-
-
-## Billing Page
-
-![Billing Page](screenshots/billing-page.png)
+The application screenshots are available in the 'screenshots(1)' folder
 
 
 # 🔮 Future Enhancements

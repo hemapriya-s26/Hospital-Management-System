@@ -77,10 +77,7 @@ The project uses file handling concepts to store and retrieve data without requi
 
 # 📂 Project Structure
 
-
-HospitalManagementSystem/
-
-```
+```text
 src
 │
 ├── pages
@@ -95,7 +92,9 @@ src
 │   └── BillingPage.java
 │
 ├── utils
-│   └── FileManager.java
+│   ├── FileManager.java
+│   ├── Constants.java
+│   └── Validation.java
 │
 └── data
     ├── patients.txt
@@ -160,7 +159,7 @@ This project uses text files for storing application data.
 
 # 📸 Screenshots
 
-The application screenshots are available in the 'screenshots(1)' folder
+The application screenshots are available in the **[screenshots](./screenshots)** folder.
 
 
 # 🔮 Future Enhancements
@@ -182,5 +181,5 @@ The project provides a simple and effective solution for managing basic hospital
 
 # 👩‍💻 Developed By
 
-**Hema Priya S**  
-**Intern ID: CIS 719**
+**Hemapriya S**  
+**Intern ID: CIS719**

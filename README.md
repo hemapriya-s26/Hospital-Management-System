@@ -1,4 +1,4 @@
-# 🏥 Hospital Management System
+# 🏥 Hospital Management GUI
 
 
 ## 👩‍💻 Intern Details
@@ -7,7 +7,7 @@
 **Full Name:** Hemapriya S  
 **Number of Weeks:** 4 Weeks
 
-**Project Name:** Hospital Management System  
+**Project Name:** Hospital Management GUI  
 **Project Level:** Intermediate  
 
 
